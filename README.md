@@ -158,7 +158,7 @@ The game is built using:
 
 ## License
 
-This project is open source and available under the MIT License.
+[MIT + No Capture 1.1 with a permanent Anthropic exclusion](LICENSE).
 
 ## Credits
 
